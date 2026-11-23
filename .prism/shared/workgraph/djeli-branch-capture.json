@@ -118,7 +118,8 @@
     "amendPass111_2026_11_16": "changelog-watch 2026-11-16: OA42 Terra carried (4th board); no new ACTION-NEEDED",
     "amendPass112_2026_11_16": "Mixdown 2026-11-16: morning-briefing 11-13 run + week backfill; AI Data Engineer vs TLDR Data misread (N179) and the over-scoped purge it drove (N180, reverted); TLDR Data 11-05 restored (N181); step 9 dead beehiiv source still in the saved prompt (N178) awaiting OA43; the 10-28 fix had no graph record (N183).",
     "amendPass113_2026_11_16": "OA43 applied: step 9 retired, TLDR Data named the data-engineering newsletter, stale-source guard added; prompt mirrored 9a0d53c.",
-    "amendPass114_2026_11_19": "changelog-watch 2026-11-19: 2 ACTION-NEEDED nodes (CW1 B roster, CW2 A plugin/CLI), contracts written not launched"
+    "amendPass114_2026_11_19": "changelog-watch 2026-11-19: 2 ACTION-NEEDED nodes (CW1 B roster, CW2 A plugin/CLI), contracts written not launched",
+    "amendPass115_2026_11_23": "changelog-watch 2026-11-23: 2 ACTION-NEEDED open asks CW3 (B, supersedes CW1) and CW4 (A, extends CW2); Claude Code changelog stale at 2.1.311."
   },
   "groups": [
     {
@@ -7941,6 +7942,42 @@
         "evidence": "https://learn.chatgpt.com/docs/changelog entries 2026-11-13 (0.169.0, 0.168.0); griot-plugin-update SKILL.md lacks --trust/multi_agent/agents.enabled; contract 2026-11-19-changelog-codex-0169-marketplace-CONTEXT.md",
         "result": "pass"
       }
+    },
+    {
+      "id": "wg:djeli-branch:CW3",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW3",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-11-23: GPT-6.2 Sol + Astra, Sol default in Codex 0.171.0, not in Arkestra roster (B)",
+      "description": "Supersedes CW1 (unrun 2026-11-19 contract). New contract + router written, not launched. Awaiting ruling run/park/not-relevant.",
+      "state": "written-not-launched",
+      "group": "open-ask",
+      "direction": "local",
+      "verification": {
+        "checked": true,
+        "evidence": "https://learn.chatgpt.com/docs/changelog entries 2026-11-17 and 2026-11-20 (Codex CLI 0.171.0); model-roster.ts at Prism aaa259f (v5.1.0) has zero gpt-6.2 ids; contract .prism/shared/plans/2026-11-23-changelog-gpt62-sol-default-CONTEXT.md",
+        "result": "pass"
+      }
+    },
+    {
+      "id": "wg:djeli-branch:CW4",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW4",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-11-23: Codex 0.170 plugin cache refresh + 0.171 marketplace auto-update setting not in griot-plugin-update (A)",
+      "description": "Extends CW2 (unrun). Documentation gap only, no code break found. Contract + router written, not launched.",
+      "state": "written-not-launched",
+      "group": "open-ask",
+      "direction": "local",
+      "verification": {
+        "checked": true,
+        "evidence": "https://learn.chatgpt.com/docs/changelog entries 2026-11-18 (0.170.0, #61129) and 2026-11-20 (0.171.0, #61286); griot-plugin-update SKILL.md has no auto-update or cache-refresh mention; contract .prism/shared/plans/2026-11-23-changelog-codex-0171-cache-autoupdate-CONTEXT.md",
+        "result": "pass"
+      }
     }
   ],
   "edges": [
@@ -12131,6 +12168,15 @@
       "newNodes": [
         "CW1",
         "CW2"
+      ],
+      "newEdges": 0,
+      "corrections": [],
+      "refused": []
+    },
+    "amendPass115_2026_11_23_2026_11_23": {
+      "newNodes": [
+        "CW3",
+        "CW4"
       ],
       "newEdges": 0,
       "corrections": [],
