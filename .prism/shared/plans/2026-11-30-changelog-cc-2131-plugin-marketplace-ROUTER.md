@@ -1,0 +1,1 @@
+Execute the Spectrum stage contract at .prism/shared/plans/2026-11-30-changelog-cc-2131-plugin-marketplace-CONTEXT.md in this repo. Read it, follow its Process in order, honour its Decisions, emit its Heartbeat tokens, and write its terminal marker. Load only the inputs each step names.
