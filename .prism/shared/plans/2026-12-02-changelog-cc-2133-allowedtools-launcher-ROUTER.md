@@ -1,0 +1,1 @@
+﻿Execute the Spectrum stage contract at .prism/shared/plans/2026-12-02-changelog-cc-2133-allowedtools-launcher-CONTEXT.md in this repo. Read it, follow its Process in order, honour its Decisions, emit its Heartbeat tokens, and write its terminal marker. Load only the inputs each step names.

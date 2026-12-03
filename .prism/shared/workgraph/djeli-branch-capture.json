@@ -120,7 +120,8 @@
     "amendPass113_2026_11_16": "OA43 applied: step 9 retired, TLDR Data named the data-engineering newsletter, stale-source guard added; prompt mirrored 9a0d53c.",
     "amendPass114_2026_11_19": "changelog-watch 2026-11-19: 2 ACTION-NEEDED nodes (CW1 B roster, CW2 A plugin/CLI), contracts written not launched",
     "amendPass115_2026_11_23": "changelog-watch 2026-11-23: 2 ACTION-NEEDED open asks CW3 (B, supersedes CW1) and CW4 (A, extends CW2); Claude Code changelog stale at 2.1.311.",
-    "amendPass116_2026_11_30": "changelog-watch 2026-11-30: 1 new A node CW5 (Claude Code 2.1.331-332 plugin/marketplace); CW3/CW4 carry-overs unrun."
+    "amendPass116_2026_11_30": "changelog-watch 2026-11-30: 1 new A node CW5 (Claude Code 2.1.331-332 plugin/marketplace); CW3/CW4 carry-overs unrun.",
+    "amendPass117_2026_12_02": "changelog-watch 2026-12-02: 3 new ACTION-NEEDED (CW6 A, CW7 A, CW8 B) plus 3 carry-overs; contracts on disk, none launched."
   },
   "groups": [
     {
@@ -7997,6 +7998,60 @@
       },
       "localId": "CW5",
       "title": "changelog-watch 2026-11-30: Claude Code 2.1.331-332 marketplace auto-update default (2026-11-30), optionalDependencies, PreSkillShellCommand not in griot-plugin-update or architect (A)"
+    },
+    {
+      "id": "wg:djeli-branch:CW6",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW6",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-12-02: Claude Code 2.1.333-334 plugin validate --json + Runs, /plugin Built-in tab, session.load / ui.key mod events, REVIEW.md not in griot-plugin-update or architect (A)",
+      "description": "Documentation gap only, no code break found. 2.1.333 read via page summary; contract verifies first. Contract + router written, not launched.",
+      "state": "written-not-launched",
+      "group": "open-ask",
+      "direction": "local",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://code.claude.com/docs/en/changelog 2.1.333 (2026-11-30), 2.1.334 (2026-12-01); Select-String at Prism HEAD e04c733 (= origin/main) found zero hits in griot-agent-architect for --json, session.load, ui.key and zero in griot-plugin-update for --json, Built-in, REVIEW.md; contract .prism/shared/plans/2026-12-02-changelog-cc-2133-2134-plugin-mods-CONTEXT.md"
+      }
+    },
+    {
+      "id": "wg:djeli-branch:CW7",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW7",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-12-02: Claude Code 2.1.333 --allowedTools / --tools can stop launch with several values; headless launcher check (A)",
+      "description": "Touches every headless claude.exe -p launch; pairs with the 2026-11-30 drift on Bash(bash:*) in allowedTools. Contract + router written, not launched.",
+      "state": "written-not-launched",
+      "group": "open-ask",
+      "direction": "local",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://code.claude.com/docs/en/changelog 2.1.333 (2026-11-30, page summary); contract .prism/shared/plans/2026-12-02-changelog-cc-2133-allowedtools-launcher-CONTEXT.md"
+      }
+    },
+    {
+      "id": "wg:djeli-branch:CW8",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW8",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-12-02: Claude Code 2.1.332/334 Claude 5.5 aliases, modelPricing cache keys, ~400K auto-compact vs OpenAI-only roster (B)",
+      "description": "model-roster.ts has no Claude entries; run decides whether it should, may end in a recorded no-change. Contract + router written, not launched.",
+      "state": "written-not-launched",
+      "group": "open-ask",
+      "direction": "local",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://code.claude.com/docs/en/changelog 2.1.332 (2026-11-25), 2.1.334 (2026-12-01); model-roster.ts at Prism HEAD e04c733 lists gpt-6.1-sol default, gpt-6-astra, gpt-6-luna, gpt-5.6 line and no claude-*-5-5 rows; contract .prism/shared/plans/2026-12-02-changelog-cc-2134-claude55-pricing-compact-CONTEXT.md"
+      }
     }
   ],
   "edges": [
@@ -10309,6 +10364,24 @@
       "to": "wg:djeli-branch:CW4",
       "kind": "awaits",
       "label": "pairs with Codex marketplace auto-update doc gap"
+    },
+    {
+      "from": "wg:djeli-branch:CW6",
+      "to": "wg:djeli-branch:CW5",
+      "kind": "awaits",
+      "label": "extends the 2.1.331-332 plugin doc gap"
+    },
+    {
+      "from": "wg:djeli-branch:CW7",
+      "to": "wg:djeli-branch:CW6",
+      "kind": "awaits",
+      "label": "launcher form shared with the plugin-mods run"
+    },
+    {
+      "from": "wg:djeli-branch:CW8",
+      "to": "wg:djeli-branch:CW3",
+      "kind": "awaits",
+      "label": "roster work pairs with the unrun GPT-6.2 onboarding"
     }
   ],
   "stats": {
@@ -10317,7 +10390,7 @@
     "untrackedNamedInSession": 19,
     "thisStage": 1,
     "openAsks": 6,
-    "edgeCount": 385,
+    "edgeCount": 388,
     "directionCounts": {
       "outbound": 7,
       "inbound": 3,
@@ -12212,6 +12285,16 @@
         "CW5"
       ],
       "newEdges": 1,
+      "corrections": [],
+      "refused": []
+    },
+    "amendPass117_2026_12_02_2026_12_03": {
+      "newNodes": [
+        "CW6",
+        "CW7",
+        "CW8"
+      ],
+      "newEdges": 3,
       "corrections": [],
       "refused": []
     }

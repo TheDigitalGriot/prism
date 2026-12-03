@@ -1,0 +1,1 @@
+﻿Execute the Spectrum stage contract at .prism/shared/plans/2026-12-02-changelog-cc-2134-claude55-pricing-compact-CONTEXT.md in this repo. Read it, follow its Process in order, honour its Decisions, emit its Heartbeat tokens, and write its terminal marker. Load only the inputs each step names.
