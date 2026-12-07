@@ -121,7 +121,8 @@
     "amendPass114_2026_11_19": "changelog-watch 2026-11-19: 2 ACTION-NEEDED nodes (CW1 B roster, CW2 A plugin/CLI), contracts written not launched",
     "amendPass115_2026_11_23": "changelog-watch 2026-11-23: 2 ACTION-NEEDED open asks CW3 (B, supersedes CW1) and CW4 (A, extends CW2); Claude Code changelog stale at 2.1.311.",
     "amendPass116_2026_11_30": "changelog-watch 2026-11-30: 1 new A node CW5 (Claude Code 2.1.331-332 plugin/marketplace); CW3/CW4 carry-overs unrun.",
-    "amendPass117_2026_12_02": "changelog-watch 2026-12-02: 3 new ACTION-NEEDED (CW6 A, CW7 A, CW8 B) plus 3 carry-overs; contracts on disk, none launched."
+    "amendPass117_2026_12_02": "changelog-watch 2026-12-02: 3 new ACTION-NEEDED (CW6 A, CW7 A, CW8 B) plus 3 carry-overs; contracts on disk, none launched.",
+    "amendPass118_2026_12_07": "changelog-watch 2026-12-07: 3 ACTION-NEEDED (1 B, 2 A) contracts written not launched; Prism HEAD fccd2dc v5.1.0; Claude release notes show Sonnet 4.5 retired 11-30 and Sonnet 4.6 leaving selector 12-08 (roster has no Claude rows, see CW8)."
   },
   "groups": [
     {
@@ -8052,6 +8053,60 @@
         "result": "pass",
         "evidence": "https://code.claude.com/docs/en/changelog 2.1.332 (2026-11-25), 2.1.334 (2026-12-01); model-roster.ts at Prism HEAD e04c733 lists gpt-6.1-sol default, gpt-6-astra, gpt-6-luna, gpt-5.6 line and no claude-*-5-5 rows; contract .prism/shared/plans/2026-12-02-changelog-cc-2134-claude55-pricing-compact-CONTEXT.md"
       }
+    },
+    {
+      "id": "wg:djeli-branch:CW9",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "description": "model-roster.ts lists gpt-5.6-sol and gpt-5.6-terra current and has no gpt-6.2-sol or gpt-6.1-terra. Contract + router written, not launched.",
+      "kind": "open-ask",
+      "group": "open-ask",
+      "direction": "local",
+      "state": "written-not-launched",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://learn.chatgpt.com/docs/changelog entry 2026-12-02; model-roster.ts lines 129-148 at Prism HEAD fccd2dc (v5.1.0); contract .prism/shared/plans/2026-12-07-changelog-gpt-56-retire-CONTEXT.md"
+      },
+      "localId": "CW9",
+      "title": "changelog-watch 2026-12-07: Codex retires GPT-5.6 Sol/Terra (2026-12-02), successors GPT-6.2 Sol / GPT-6.1 Terra absent from roster (B)"
+    },
+    {
+      "id": "wg:djeli-branch:CW10",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "description": "griot-agent-architect SKILL.md has no background key and no validate bin/ warning note. Contract + router written, not launched.",
+      "kind": "open-ask",
+      "group": "open-ask",
+      "direction": "local",
+      "state": "written-not-launched",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://code.claude.com/docs/en/changelog 2.1.336 (2026-12-03), 2.1.337 (2026-12-04); grep of skills/griot-agent-architect at Prism HEAD fccd2dc; contract .prism/shared/plans/2026-12-07-changelog-skill-background-frontmatter-CONTEXT.md"
+      },
+      "localId": "CW10",
+      "title": "changelog-watch 2026-12-07: Claude Code 2.1.336/337 skill background frontmatter + plugin validate bin/ warning vs griot-agent-architect (A)"
+    },
+    {
+      "id": "wg:djeli-branch:CW11",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "description": "griot-plugin-update SKILL.md covers none of git@/https/owner-repo install, org-blocked refusal, or Codex 0.174.0 signed-archive verification. Contract + router written, not launched.",
+      "kind": "open-ask",
+      "group": "open-ask",
+      "direction": "local",
+      "state": "written-not-launched",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://code.claude.com/docs/en/changelog 2.1.337 (2026-12-04); https://learn.chatgpt.com/docs/changelog Codex CLI 0.174.0 (2026-12-04); grep of griot-plugin-update SKILL.md; contract .prism/shared/plans/2026-12-07-changelog-plugin-install-mechanics-CONTEXT.md"
+      },
+      "localId": "CW11",
+      "title": "changelog-watch 2026-12-07: plugin install mechanics (git-address install, Codex signed archives) vs griot-plugin-update (A)"
     }
   ],
   "edges": [
@@ -12295,6 +12350,16 @@
         "CW8"
       ],
       "newEdges": 3,
+      "corrections": [],
+      "refused": []
+    },
+    "amendPass118_2026_12_07_2026_12_07": {
+      "newNodes": [
+        "CW9",
+        "CW10",
+        "CW11"
+      ],
+      "newEdges": 0,
       "corrections": [],
       "refused": []
     }

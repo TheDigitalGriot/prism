@@ -1,0 +1,1 @@
+Read and execute the Spectrum stage contract at .prism/shared/plans/2026-12-07-changelog-skill-background-frontmatter-CONTEXT.md. Follow its Process steps in order, honor its locked Decisions, emit its Heartbeat tokens, and finish by writing its terminal marker.
