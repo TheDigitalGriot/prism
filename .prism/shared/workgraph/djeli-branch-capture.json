@@ -122,7 +122,8 @@
     "amendPass115_2026_11_23": "changelog-watch 2026-11-23: 2 ACTION-NEEDED open asks CW3 (B, supersedes CW1) and CW4 (A, extends CW2); Claude Code changelog stale at 2.1.311.",
     "amendPass116_2026_11_30": "changelog-watch 2026-11-30: 1 new A node CW5 (Claude Code 2.1.331-332 plugin/marketplace); CW3/CW4 carry-overs unrun.",
     "amendPass117_2026_12_02": "changelog-watch 2026-12-02: 3 new ACTION-NEEDED (CW6 A, CW7 A, CW8 B) plus 3 carry-overs; contracts on disk, none launched.",
-    "amendPass118_2026_12_07": "changelog-watch 2026-12-07: 3 ACTION-NEEDED (1 B, 2 A) contracts written not launched; Prism HEAD fccd2dc v5.1.0; Claude release notes show Sonnet 4.5 retired 11-30 and Sonnet 4.6 leaving selector 12-08 (roster has no Claude rows, see CW8)."
+    "amendPass118_2026_12_07": "changelog-watch 2026-12-07: 3 ACTION-NEEDED (1 B, 2 A) contracts written not launched; Prism HEAD fccd2dc v5.1.0; Claude release notes show Sonnet 4.5 retired 11-30 and Sonnet 4.6 leaving selector 12-08 (roster has no Claude rows, see CW8).",
+    "amendPass119_2026_12_14": "changelog-watch 2026-12-14: three ACTION-NEEDED nodes (GPT-6.3 Astra, Claude Code 2.1.339-346, Codex 0.175-0.177), contracts written not launched"
   },
   "groups": [
     {
@@ -8107,6 +8108,60 @@
       },
       "localId": "CW11",
       "title": "changelog-watch 2026-12-07: plugin install mechanics (git-address install, Codex signed archives) vs griot-plugin-update (A)"
+    },
+    {
+      "id": "wg:djeli-branch:CW12",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW12",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-12-14: GPT-6.3 Astra default (Codex 0.177.3) vs Arkestra roster (B)",
+      "description": "Roster at Prism 535f608 has no 6.2 or 6.3 id; carryover 12-07 gpt-5.6 retirement contract still unrun, threads auto-switch 12-23. Contract + router written, not launched.",
+      "state": "written-not-launched",
+      "direction": "local",
+      "group": "open-ask",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://learn.chatgpt.com/docs/changelog Codex CLI 0.177.3 (2026-12-11); grep of model-roster.ts 6.2/6.3 = 0 hits; contract .prism/shared/plans/2026-12-14-changelog-gpt-63-astra-CONTEXT.md"
+      }
+    },
+    {
+      "id": "wg:djeli-branch:CW13",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW13",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-12-14: Claude Code 2.1.339-2.1.346 plugin and headless-CLI mechanics vs griot-plugin-update + launchers (A)",
+      "description": "User-scope install, no reload, new-version-or-reinstall rule, 64 KB frontmatter ceiling, validate bin/ note, headless mv allow rule and --allow-account-switch. Contract + router written, not launched.",
+      "state": "written-not-launched",
+      "direction": "local",
+      "group": "open-ask",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://code.claude.com/docs/en/changelog 2.1.339 (2026-12-07), 2.1.340 (2026-12-08), 2.1.341 (2026-12-09), 2.1.346 (2026-12-11); grep of griot-plugin-update SKILL.md; contract .prism/shared/plans/2026-12-14-changelog-cc-2139-2146-plugin-cli-CONTEXT.md"
+      }
+    },
+    {
+      "id": "wg:djeli-branch:CW14",
+      "originLane": "open-ask",
+      "outputs": [],
+      "contractPath": null,
+      "localId": "CW14",
+      "kind": "open-ask",
+      "title": "changelog-watch 2026-12-14: Codex CLI 0.175-0.177 plugin and CLI surface vs griot-plugin-update 2C (A)",
+      "description": "Plugin hooks in plugin.json, codex exec --cloud, -c deprecated, codex cloud and apply removed, /plugins. Contract + router written, not launched.",
+      "state": "written-not-launched",
+      "direction": "local",
+      "group": "open-ask",
+      "verification": {
+        "checked": true,
+        "result": "pass",
+        "evidence": "https://learn.chatgpt.com/docs/changelog Codex CLI 0.175.0 (2026-12-09), 0.177.0 (2026-12-11); grep of griot-plugin-update SKILL.md; contract .prism/shared/plans/2026-12-14-changelog-codex-0175-0177-plugin-surface-CONTEXT.md"
+      }
     }
   ],
   "edges": [
@@ -12358,6 +12413,16 @@
         "CW9",
         "CW10",
         "CW11"
+      ],
+      "newEdges": 0,
+      "corrections": [],
+      "refused": []
+    },
+    "amendPass119_2026_12_14_2026_12_14": {
+      "newNodes": [
+        "CW12",
+        "CW13",
+        "CW14"
       ],
       "newEdges": 0,
       "corrections": [],
